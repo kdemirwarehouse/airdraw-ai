@@ -17,10 +17,10 @@ Status: **Accepted** (decided by the owner), **Proposed** (needs the owner),
 | D9 | 2026-12-25 | Python 3.12, PyTorch 2.16 (CUDA 13.2 build) | Verified on the target laptop | Default |
 | D10 | 2026-12-25 | JSON messages over WebSocket | Readable; the data rate is tiny | Default |
 | D11 | 2026-12-25 | Minimal GitHub Actions workflow: Ruff and pytest without PyTorch | Check every pull request | Default |
-| D12 | 2026-12-25 | Primary training data: Quick, Draw! **raw** files (CC BY 4.0) | Only checked open option with timed strokes at scale | Proposed |
-| D13 | 2026-12-25 | Do not use WiTA or AirLetters in the first release | WiTA states no licence; AirLetters forbids combining with self-collected data and is video only | Proposed |
-| D14 | 2026-12-25 | Evaluate FMKit word-210 as the in-air test set | CC BY 4.0 and writer IDs; format still unverified | Proposed |
-| D15 | 2026-12-25 | Working title: "Causal and bidirectional gap completion for air-drawn fingertip trajectories" | "Occlusion-aware" overclaims for the first release | Proposed |
+| D12 | 2026-12-25 | Primary training data: Quick, Draw! **raw** files (CC BY 4.0) | Only checked open option with timed strokes at scale | Accepted |
+| D13 | 2026-12-25 | Do not use WiTA or AirLetters in the first release | WiTA states no licence; AirLetters forbids combining with self-collected data and is video only | Accepted |
+| D14 | 2026-12-25 | Evaluate FMKit word-210 as the in-air test set | CC BY 4.0 and writer IDs; format still unverified | Accepted |
+| D15 | 2026-12-26 | Keep the brief's title: "Occlusion-Aware Air Drawing Reconstruction Using Lightweight Spatio-Temporal Neural Networks" (a proposed retitle was declined) | Owner's choice | Accepted |
 
 ## Open, to decide later
 
