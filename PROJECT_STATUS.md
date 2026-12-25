@@ -43,7 +43,6 @@ See `DECISIONS.md`. Decided by the owner on 2026-12-26:
 - WiTA has no stated licence; AirLetters terms are restrictive.
 - Not accessed: the STGAE PDF, the DFKI page, 6DMG, the content of the YouTube
   reference. FMKit's data format is unverified.
-- A GitHub project named `AirDraw-AI` already exists.
 
 ## Concepts to learn next
 

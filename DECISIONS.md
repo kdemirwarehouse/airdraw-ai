@@ -21,8 +21,8 @@ Status: **Accepted** (decided by the owner), **Proposed** (needs the owner),
 | D13 | 2026-12-25 | Do not use WiTA or AirLetters in the first release | WiTA states no licence; AirLetters forbids combining with self-collected data and is video only | Accepted |
 | D14 | 2026-12-25 | Evaluate FMKit word-210 as the in-air test set | CC BY 4.0 and writer IDs; format still unverified | Accepted |
 | D15 | 2026-12-26 | Keep the brief's title: "Occlusion-Aware Air Drawing Reconstruction Using Lightweight Spatio-Temporal Neural Networks" (a proposed retitle was declined) | Owner's choice | Accepted |
+| D16 | 2026-12-26 | The project name stays AirDraw AI, repository `kdemirwarehouse/airdraw-ai` (another user's `AirDraw-AI` repository is unrelated) | Owner's choice | Accepted |
 
 ## Open, to decide later
 
-- Project name: a GitHub repository called `AirDraw-AI` already exists.
 - How to get ground truth for real occlusion (see research questions).
