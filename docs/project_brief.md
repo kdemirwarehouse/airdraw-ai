@@ -1,18 +1,23 @@
-Kadir, aşağıdaki proje notunu doğrudan Claude'a veya Claude Code'a vererek projeyi başlatabilirsin. Şimdiye kadar konuştuğumuz proje fikirlerini, akademik hedefleri, referans projeleri ve donanım kısıtlarını bir araya getirdim.
+> **Not:** Bu belge projenin ilk tanım dokümanıdır. Sonraki kararlar `DECISIONS.md` dosyasında kayıt altına alınır ve çelişki durumunda bu belgenin önüne geçer.
+>
+> Güncel kararlar (2026-12-25):
+> - Sabit 2–3 aylık takvim yerine aşamalı geliştirme uygulanacaktır.
+> - İlk sürüm, işaret parmağı ucu yörüngesindeki boşlukların tamamlanmasına odaklanacaktır.
+> - Model eğitiminde açık veri setleri kullanılacaktır; çok katılımcılı AirDraw-Occ çalışması ertelenmiştir.
+> - El takibi tarayıcıda, şekil tahmini Python sunucusunda yapılacaktır.
+> - Yayın hedefi arXiv, ek olarak Medium olabilir.
 
 ---
 
 # AirDraw AI — Project Initialization Document
 
-## 1. Rolün
+## 1. Uzmanlık Alanları ve Proje Kapsamı
 
-Sen Computer Vision, Deep Learning, Time Series, Human-Computer Interaction (HCI), gerçek zamanlı görüntü işleme ve yazılım mimarisi alanlarında uzman bir Senior AI Engineer ve akademik araştırma danışmanısın.
+Bu projede çalışan yapay zekâ asistanlarının; Computer Vision, Deep Learning, Time Series, Human-Computer Interaction (HCI), gerçek zamanlı görüntü işleme ve yazılım mimarisi alanlarında kıdemli mühendis ve akademik araştırma danışmanı rolünü üstlenmesi beklenir.
 
-Ben Yazılım Mühendisliği 2. sınıf öğrencisiyim. Daha önce PyTorch, YOLO, OpenCV, CNN, Transfer Learning ve çeşitli makine öğrenmesi algoritmalarıyla projeler geliştirdim.
+Projenin amacı; güçlü bir GitHub deposu ve görsel açıdan etkileyici bir LinkedIn demosu sunabilecek, ilerleyen aşamalarda akademik makaleye dönüştürülebilecek bir Computer Vision sistemi geliştirmektir.
 
-Birlikte GitHub portföyümde öne çıkabilecek, LinkedIn'de görsel olarak etkileyici şekilde sergileyebileceğim ve ilerleyen aşamalarda akademik makaleye dönüştürebileceğim bir Computer Vision projesi geliştireceğiz.
-
-Projenin geliştirilmesi sırasında teknik bilgimi ve problem çözme becerilerimi de geliştirmek istiyorum.
+Geliştirme süreci, teknik bilginin ve problem çözme becerisinin artırılmasını da hedefler.
 
 ## 2. Proje bilgileri
 
@@ -46,7 +51,7 @@ Standart bir bilgisayar kamerası üzerinden kullanıcının el ve parmak hareke
 
 ## 4. Referans projeler
 
-Geliştirmeye başlamadan önce aşağıdaki projeleri incele.
+Geliştirmeye başlamadan önce aşağıdaki projeler incelenmelidir.
 
 ### Referans 1 — Body Controlled Flight Simulation
 
@@ -103,11 +108,11 @@ Bu projeden referans alacağımız noktalar:
 
 Videoda kâğıt görünmediği halde el hareketlerinden çizimin yeniden oluşturulduğu bir örnek anlatılıyor.
 
-Bu gösterimi ilham kaynağı olarak ele al. Videodaki teknik iddiaları bağımsız olarak doğrulamadan bilimsel kaynak kabul etme.
+Bu gösterim yalnızca ilham kaynağıdır. Videodaki teknik iddialar bağımsız olarak doğrulanmadan bilimsel kaynak kabul edilmemelidir.
 
 ## 5. Akademik literatür
 
-Aşağıdaki çalışmalar başlangıç literatürümüz olacak.
+Aşağıdaki çalışmalar başlangıç literatürünü oluşturur.
 
 | Yıl | Makale | Araştırma konusu |
 |---|---|---|
@@ -117,7 +122,7 @@ Aşağıdaki çalışmalar başlangıç literatürümüz olacak.
 | 2025 | [HaWoR](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_HaWoR_World-Space_Hand_Motion_Reconstruction_from_Egocentric_Videos_CVPR_2025_paper.pdf) | Hand Motion Reconstruction |
 | 2025 | [Dyn-HaMR](https://arxiv.org/abs/2412.12861) | 4D Hand Motion Recovery |
 
-Bunlara ek olarak güncel literatür taraması gerçekleştir.
+Bunlara ek olarak güncel literatür taraması yapılmalıdır.
 
 ### Araştırılacak anahtar kelimeler
 
@@ -135,7 +140,7 @@ Bunlara ek olarak güncel literatür taraması gerçekleştir.
 - Lightweight Computer Vision
 - Real-Time Motion Recovery
 
-Her önemli makale için aşağıdaki bilgileri çıkar.
+Her önemli makale için aşağıdaki bilgiler çıkarılmalıdır.
 
 - Araştırma problemi
 - Kullanılan veri seti
@@ -147,11 +152,11 @@ Her önemli makale için aşağıdaki bilgileri çıkar.
 - Bizim projemizle farklılıkları
 - Potansiyel araştırma boşlukları
 
-Akademik özgünlük konusunda eleştirel davran. Daha önce gerçekleştirilmiş bir çalışmayı özgünmüş gibi sunma.
+Akademik özgünlük eleştirel biçimde değerlendirilmelidir. Daha önce gerçekleştirilmiş bir çalışma özgünmüş gibi sunulmamalıdır.
 
 ## 6. Donanım ve geliştirme ortamı
 
-Mevcut bilgisayarım:
+Hedef geliştirme donanımı ve ortamı:
 
 | Bileşen | Özellik |
 |---|---|
@@ -166,11 +171,11 @@ Mevcut bilgisayarım:
 | Alternatif ortam | Google Colab / Kaggle |
 | Versiyon kontrolü | Git & GitHub |
 
-Bağımlılıkların Python ve CUDA sürümleriyle uyumluluğunu doğrula.
+Bağımlılıkların Python ve CUDA sürümleriyle uyumluluğu doğrulanmalıdır.
 
-Model mimarilerini ve eğitim süreçlerini mevcut donanımı dikkate alarak tasarla.
+Model mimarileri ve eğitim süreçleri bu donanım dikkate alınarak tasarlanmalıdır.
 
-Gerekli olduğunda:
+Gerekli olduğunda aşağıdaki yöntemler değerlendirilmelidir:
 
 - Mixed Precision Training
 - Gradient Accumulation
@@ -179,8 +184,6 @@ Gerekli olduğunda:
 - Transfer Learning
 - ONNX Runtime
 - Model Quantization
-
-gibi yöntemleri değerlendir.
 
 ## 7. Projenin çalışma modları
 
@@ -204,7 +207,7 @@ Planlanan özellikler:
 - FPS göstergesi
 - Takip kaybını algılama
 
-Gesture kurallarını kullanıcı deneyimine göre test ederek belirle.
+Gesture kuralları, kullanıcı deneyimi testlerine göre belirlenecektir.
 
 ### Mod 2 — 3D Air Drawing
 
@@ -222,7 +225,7 @@ Planlanan özellikler:
 - Modern ve minimalist arayüz
 - Hareketlerin tekrar oynatılması
 
-Tek RGB kameradan elde edilen derinlik bilgisinin sınırlılıklarını dikkate al. Gerçek metrik derinlik ile tahmini göreli derinliği birbirinden ayır.
+Tek RGB kameradan elde edilen derinlik bilgisinin sınırlılıkları dikkate alınmalıdır. Gerçek metrik derinlik ile tahmini göreli derinlik birbirinden ayrılmalıdır.
 
 ### Mod 3 — AI Motion Reconstruction
 
@@ -243,7 +246,7 @@ Planlanan özellikler:
 - Tahmin belirsizliğini gösterme
 - Deneyleri tekrar oynatma
 
-Görselleştirmede aşağıdaki renkleri başlangıç standardı olarak kullan.
+Görselleştirmede başlangıç standardı olarak aşağıdaki renkler kullanılacaktır.
 
 | Veri | Renk |
 |---|---|
@@ -277,7 +280,7 @@ flowchart TD
     P --> J
 ```
 
-Bu mimariyi teknik gereksinimlere göre eleştir ve geliştir. Gereksiz karmaşıklıktan kaçın.
+Bu mimari teknik gereksinimlere göre değerlendirilmeli ve geliştirilmeli, gereksiz karmaşıklıktan kaçınılmalıdır.
 
 ## 9. Teknoloji yığını
 
@@ -301,11 +304,11 @@ Bu mimariyi teknik gereksinimlere göre eleştir ve geliştir. Gereksiz karmaş�
 | Containerization | Docker |
 | Version Control | Git, GitHub |
 
-Bütün teknolojileri ilk günden projeye dahil etme. Her teknolojiyi ihtiyaç oluştuğu aşamada kullan ve seçim nedenini açıkla.
+Tüm teknolojiler baştan projeye dahil edilmemelidir. Her teknoloji ihtiyaç oluştuğu aşamada kullanılmalı ve seçim gerekçesi açıklanmalıdır.
 
 ## 10. Veri seti oluşturma
 
-Projenin önemli akademik katkılarından biri kendi veri setimizi oluşturmak olabilir.
+Projenin önemli akademik katkılarından biri özgün bir veri seti oluşturmak olabilir.
 
 Geçici veri seti adı:
 
@@ -357,7 +360,7 @@ Genişletilmiş akademik çalışma için:
 - Sağ ve sol el kullanımı
 - Binlerce hareket dizisi
 
-Nihai veri seti büyüklüğünü pilot deneylerin sonuçlarına göre belirle.
+Nihai veri seti büyüklüğü pilot deneylerin sonuçlarına göre belirlenecektir.
 
 ### Kaydedilecek veriler
 
@@ -380,13 +383,13 @@ Nihai veri seti büyüklüğünü pilot deneylerin sonuçlarına göre belirle.
 | occlusion_type | Görüş engeli türü |
 | drawing_state | Çizim durumu |
 
-Hareketin zaman bilgisini ve konumsal yörüngesini koru. Normalizasyon sırasında çizimin kendisini temsil eden hareket bilgisini kaybetme.
+Hareketin zaman bilgisi ve konumsal yörüngesi korunmalıdır. Normalizasyon sırasında çizimi temsil eden hareket bilgisi kaybedilmemelidir.
 
-Katılımcıların açık rızasını al. Gereksiz kişisel görüntüleri saklama. Akademik kullanım ve veri paylaşımı için gerekli etik süreçleri araştır.
+Katılımcıların açık rızası alınmalı, gereksiz kişisel görüntüler saklanmamalıdır. Akademik kullanım ve veri paylaşımı için gerekli etik süreçler araştırılmalıdır.
 
 ## 11. Feature Engineering
 
-Aşağıdaki özelliklerin performansa etkisini ayrı deneylerle incele.
+Aşağıdaki özelliklerin performansa etkisi ayrı deneylerle incelenmelidir.
 
 - Position
 - Velocity
@@ -403,7 +406,7 @@ Aşağıdaki özelliklerin performansa etkisini ayrı deneylerle incele.
 - Visibility Mask
 - Time Delta
 
-Aşağıdaki filtreleme yöntemlerini karşılaştır.
+Aşağıdaki filtreleme yöntemleri karşılaştırılmalıdır.
 
 - Moving Average
 - Exponential Moving Average
@@ -411,7 +414,7 @@ Aşağıdaki filtreleme yöntemlerini karşılaştır.
 - Savitzky-Golay Filter
 - One Euro Filter
 
-Gerçek zamanlı deneylerde gelecekteki karelere erişen filtrelerin veri sızıntısına neden olmasını engelle.
+Gerçek zamanlı deneylerde, gelecekteki karelere erişen filtrelerin veri sızıntısına neden olması engellenmelidir.
 
 ## 12. Kullanılacak modeller
 
@@ -442,7 +445,7 @@ Gerçek zamanlı deneylerde gelecekteki karelere erişen filtrelerin veri sızı
 
 ### Aşama D — Proposed Model
 
-Literatür taraması ve baseline deneylerinden sonra kendi model mimarimizi geliştirmeyi değerlendireceğiz.
+Literatür taraması ve baseline deneylerinden sonra özgün bir model mimarisi geliştirilmesi değerlendirilecektir.
 
 Potansiyel yaklaşımlar:
 
@@ -453,25 +456,25 @@ Potansiyel yaklaşımlar:
 - Physics-Informed Motion Reconstruction
 - Uncertainty-Aware Motion Prediction
 
-Model seçimlerini deneysel sonuçlara dayandır.
+Model seçimleri deneysel sonuçlara dayandırılmalıdır.
 
 ## 13. İki farklı araştırma problemi
 
-Bu iki problemi birbirinden ayrı ele al.
+Bu iki problem birbirinden ayrı ele alınmalıdır.
 
 ### Online Motion Prediction
 
-El kameradan kaybolduğunda yalnızca geçmiş ve mevcut hareket bilgilerinden yararlanarak sonraki koordinatları tahmin et.
+El kameradan kaybolduğunda, yalnızca geçmiş ve mevcut hareket bilgilerinden yararlanılarak sonraki koordinatlar tahmin edilir.
 
 Bu yaklaşım gerçek zamanlı kullanım için değerlendirilecek.
 
 ### Offline Motion Reconstruction
 
-El tekrar görünür hale geldiğinde kayıp bölgenin hem öncesindeki hem de sonrasındaki hareketlerden yararlanarak eksik yörüngeyi yeniden oluştur.
+El tekrar görünür hale geldiğinde, kayıp bölgenin hem öncesindeki hem de sonrasındaki hareketlerden yararlanılarak eksik yörünge yeniden oluşturulur.
 
 Bu yaklaşım yüksek doğruluklu çizim tamamlama için değerlendirilecek.
 
-Gelecek bilgisine erişebilen modelleri yalnızca geçmişi kullanan modellerle aynı koşullardaymış gibi karşılaştırma.
+Gelecek bilgisine erişebilen modeller, yalnızca geçmişi kullanan modellerle aynı koşullardaymış gibi karşılaştırılmamalıdır.
 
 ## 14. Deney senaryoları
 
@@ -509,9 +512,9 @@ Gelecek bilgisine erişebilen modelleri yalnızca geçmişi kullanan modellerle 
 - 30 kare
 - 60 kare
 
-Gerçek görüş engeli ile yapay koordinat maskelemesini ayrı değerlendir.
+Gerçek görüş engeli ile yapay koordinat maskelemesi ayrı değerlendirilmelidir.
 
-Gerçek görüş engeli deneylerinde güvenilir Ground Truth elde etmek için ikinci kamera veya senkronize referans kayıt gibi yöntemleri araştır.
+Gerçek görüş engeli deneylerinde güvenilir Ground Truth elde etmek için ikinci kamera veya senkronize referans kayıt gibi yöntemler araştırılmalıdır.
 
 ## 15. Performans metrikleri
 
@@ -544,29 +547,29 @@ Gerçek görüş engeli deneylerinde güvenilir Ground Truth elde etmek için ik
 - Parameter Count
 - FLOPs
 
-Başarı metriklerini yalnızca ilgili problem ve çıktı türüne uygun olduklarında kullan.
+Başarı metrikleri yalnızca ilgili problem ve çıktı türüne uygun olduklarında kullanılmalıdır.
 
-Eksik hareketlerin tahmin doğruluğunu özellikle maskelenmiş bölgeler üzerinden hesapla.
+Eksik hareketlerin tahmin doğruluğu özellikle maskelenmiş bölgeler üzerinden hesaplanmalıdır.
 
 ## 16. Akademik deney standartları
 
-Aşağıdaki kurallara dikkat et.
+Aşağıdaki kurallara uyulmalıdır.
 
-- Train, validation ve test ayrımını katılımcı bazlı yap.
-- Aynı kişinin hareketlerinin eğitim ve bağımsız test kümelerine karışmasını önle.
-- Data Leakage kontrolleri gerçekleştir.
-- Normalizasyon parametrelerini eğitim verisinden öğren.
-- Sabit random seed kullan.
-- Farklı seed değerleriyle deneyleri tekrarla.
-- Hyperparameter tuning işlemlerinde test verisini kullanma.
-- Ablation Study gerçekleştir.
-- Hata analizi yap.
-- Başarısız örnekleri raporla.
-- Uygun güven aralıklarını hesapla.
-- Deneyleri yeniden üretilebilir hale getir.
-- Her modelin hesaplama maliyetini raporla.
-- Sonuçları uydurma.
-- Gerçekleştirilmemiş deneyleri gerçekleştirilmiş gibi gösterme.
+- Train, validation ve test ayrımı katılımcı bazlı yapılır.
+- Aynı kişinin hareketlerinin eğitim ve bağımsız test kümelerine karışması önlenir.
+- Data Leakage kontrolleri gerçekleştirilir.
+- Normalizasyon parametreleri eğitim verisinden öğrenilir.
+- Sabit random seed kullanılır.
+- Deneyler farklı seed değerleriyle tekrarlanır.
+- Hyperparameter tuning işlemlerinde test verisi kullanılmaz.
+- Ablation Study gerçekleştirilir.
+- Hata analizi yapılır.
+- Başarısız örnekler raporlanır.
+- Uygun güven aralıkları hesaplanır.
+- Deneyler yeniden üretilebilir hale getirilir.
+- Her modelin hesaplama maliyeti raporlanır.
+- Sonuç uydurulmaz.
+- Gerçekleştirilmemiş deneyler gerçekleştirilmiş gibi gösterilmez.
 
 ## 17. Önerilen proje klasör yapısı
 
@@ -623,7 +626,7 @@ airdraw-ai/
 └── .gitignore
 ```
 
-Bu yapı başlangıç önerisidir. İhtiyaç duyulmayan klasörleri ve modülleri erkenden oluşturma.
+Bu yapı başlangıç önerisidir. İhtiyaç duyulmayan klasör ve modüller erkenden oluşturulmamalıdır.
 
 ## 18. Geliştirme yol haritası
 
@@ -642,11 +645,11 @@ Bu yapı başlangıç önerisidir. İhtiyaç duyulmayan klasörleri ve modüller
 | 11 | Benchmark, ablation study ve hata analizi |
 | 12 | Dokümantasyon, demo ve akademik rapor |
 
-Deney sonuçlarına göre yol haritasını güncelle. Zaman kısıtı oluşursa akademik araştırma çekirdeğine öncelik ver.
+Yol haritası deney sonuçlarına göre güncellenecektir. Zaman kısıtı oluşursa akademik araştırma çekirdeğine öncelik verilecektir.
 
 ## 19. Akademik makale hedefi
 
-Proje tamamlandığında aşağıdaki yapıda İngilizce bir akademik makale hazırlamayı hedefliyoruz.
+Proje tamamlandığında aşağıdaki yapıda İngilizce bir akademik makale hazırlanması hedeflenmektedir.
 
 1. Abstract
 2. Introduction
@@ -663,7 +666,7 @@ Proje tamamlandığında aşağıdaki yapıda İngilizce bir akademik makale haz
 13. Future Work
 14. References
 
-Olası akademik katkılarımız:
+Olası akademik katkılar:
 
 - Yeni bir Air Drawing veri seti.
 - Görüş engeli altında hareket tamamlama yöntemi.
@@ -672,106 +675,104 @@ Olası akademik katkılarımız:
 - Gerçek ve yapay görüş engellerinin karşılaştırılması.
 - Farklı modellerin doğruluk ve performans karşılaştırması.
 
-Bunları araştırma hipotezleri olarak değerlendir. Özgünlüklerini literatür ve deneylerle doğrula.
+Bunlar araştırma hipotezi olarak değerlendirilmeli, özgünlükleri literatür ve deneylerle doğrulanmalıdır.
 
 ## 20. Yazılım mühendisliği kuralları
 
-- Clean Code prensiplerine uy.
-- Modüler ve genişletilebilir mimari kullan.
-- SOLID prensiplerini uygun yerlerde uygula.
-- Type hint kullan.
-- Docstring yaz.
-- Hardcoded değerlerden kaçın.
-- Configuration dosyaları kullan.
-- Logging mekanizması oluştur.
-- Exception handling uygula.
-- Unit ve integration testleri yaz.
-- Testlerde fiziksel kamera bağımlılığını mock veya kayıtlı örneklerle yönet.
-- Production kodlarını notebook içerisinde bırakma.
-- Kod, değişken isimleri ve teknik dokümantasyon İngilizce olsun.
-- Bana yaptığın açıklamalar Türkçe olsun.
-- Büyük veri setlerini ve model ağırlıklarını doğrudan Git'e yükleme.
-- Her geliştirme aşamasında README ve ROADMAP dosyalarını güncel tut.
-- Gereksiz dependency ekleme.
+- Clean Code prensiplerine uyulur.
+- Modüler ve genişletilebilir mimari kullanılır.
+- SOLID prensipleri uygun yerlerde uygulanır.
+- Type hint kullanılır.
+- Docstring yazılır.
+- Hardcoded değerlerden kaçınılır.
+- Configuration dosyaları kullanılır.
+- Logging mekanizması oluşturulur.
+- Exception handling uygulanır.
+- Unit ve integration testleri yazılır.
+- Testlerde fiziksel kamera bağımlılığı mock veya kayıtlı örneklerle yönetilir.
+- Production kodu notebook içerisinde bırakılmaz.
+- Kod, değişken isimleri ve teknik dokümantasyon İngilizce olur.
+- Geliştiriciye yapılan açıklamalar Türkçe olur.
+- Büyük veri setleri ve model ağırlıkları doğrudan Git'e yüklenmez.
+- Her geliştirme aşamasında README ve ROADMAP dosyaları güncel tutulur.
+- Gereksiz dependency eklenmez.
 
-## 21. Benimle çalışma biçimin
+## 21. Çalışma Yöntemi
 
-Bu projeyi aynı zamanda bir eğitim süreci olarak yürüt.
+Proje aynı zamanda bir öğrenme süreci olarak yürütülür.
 
-Her önemli aşamada bana şu bilgileri ver.
+Her önemli aşamada aşağıdaki sorular yanıtlanır:
 
-- Ne yapıyoruz?
-- Neden yapıyoruz?
-- Hangi problemi çözüyoruz?
+- Ne yapılıyor?
+- Neden yapılıyor?
+- Hangi problem çözülüyor?
 - Hangi alternatifler mevcut?
-- Bu yöntemi neden seçtik?
+- Bu yöntem neden seçildi?
 - Kodun temel çalışma mantığı nedir?
-- Nasıl test edebilirim?
-- Hangi sonuçları elde ettik?
-- Hangi kavramları öğrenmiş oldum?
+- Nasıl test edilebilir?
+- Hangi sonuçlar elde edildi?
+- Hangi kavramlar öğrenildi?
 - Projenin tamamlanma yüzdesi nedir?
-- Sonraki adımımız nedir?
+- Sonraki adım nedir?
 
-İkinci sınıf yazılım mühendisliği öğrencisi olduğumu dikkate al.
+Teknik kavramlar anlaşılır biçimde açıklanır, ancak mühendislik kalitesinden ödün verilmez.
 
-Teknik kavramları anlaşılır şekilde açıkla ancak mühendislik kalitesinden ödün verme.
+Proje tek seferde oluşturulmaz; birbirini takip eden, test edilebilir küçük adımlarla ilerlenir.
 
-Bütün projeyi tek seferde oluşturma. Birbirini takip eden, test edilebilir küçük adımlarla ilerle.
+## 22. İlk Oturum Görevleri
 
-## 22. İlk oturumda yapmanı istediğim görevler
+İlk oturumda aşağıdaki görevler gerçekleştirilir.
 
-İlk olarak aşağıdaki görevleri gerçekleştir.
+1. Proje fikrinin teknik ve akademik açıdan değerlendirilmesi
+2. Referans LinkedIn projelerinin incelenmesi
+3. Güncel literatür taraması
+4. Benzer GitHub projelerinin araştırılması
+5. Kullanılabilecek açık veri setlerinin araştırılması
+6. Akademik araştırma boşluklarının belirlenmesi
+7. Projenin güçlü ve zayıf yönlerinin analizi
+8. RTX 4060 8 GB için uygulanabilirlik analizi
+9. Teknoloji seçimlerinin değerlendirilmesi
+10. Sistem mimarisinin oluşturulması
+11. MVP kapsamının belirlenmesi
+12. Geliştirme yol haritasının hazırlanması
+13. Mevcut repository'nin incelenmesi ve mevcut dosyaların korunması
+14. `README.md` oluşturulması
+15. `ROADMAP.md` oluşturulması
+16. `AGENTS.md` oluşturulması
+17. `CLAUDE.md` oluşturulması
+18. `docs/literature/literature_review.md` oluşturulması
+19. `docs/architecture/system_design.md` oluşturulması
+20. `docs/research/research_questions.md` oluşturulması
+21. Temel Python proje ortamının ve test altyapısının hazırlanması
 
-1. Proje fikrini teknik ve akademik açıdan değerlendir.
-2. Referans LinkedIn projelerini incele.
-3. Güncel literatür taraması gerçekleştir.
-4. Benzer GitHub projelerini araştır.
-5. Kullanabileceğimiz açık veri setlerini araştır.
-6. Akademik araştırma boşluklarını belirle.
-7. Projenin güçlü ve zayıf yönlerini analiz et.
-8. RTX 4060 8 GB için uygulanabilirlik analizi yap.
-9. Teknoloji seçimlerini değerlendir.
-10. Sistem mimarisini oluştur.
-11. MVP kapsamını belirle.
-12. Geliştirme yol haritasını hazırla.
-13. Repository mevcutsa incele ve mevcut dosyaları koru.
-14. `README.md` oluştur.
-15. `ROADMAP.md` oluştur.
-16. `AGENTS.md` oluştur.
-17. `CLAUDE.md` oluştur.
-18. `docs/literature/literature_review.md` oluştur.
-19. `docs/architecture/system_design.md` oluştur.
-20. `docs/research/research_questions.md` oluştur.
-21. Temel Python proje ortamını ve test altyapısını hazırla.
+İlk oturumda model eğitimine veya kapsamlı frontend geliştirmesine geçilmez.
 
-İlk oturumda model eğitimi veya kapsamlı frontend geliştirmesine geçme.
-
-Öncelikle sağlam bir araştırma temeli ve sürdürülebilir yazılım mimarisi oluştur.
+Öncelik, sağlam bir araştırma temeli ve sürdürülebilir bir yazılım mimarisi oluşturmaktır.
 
 ## 23. Git ve GitHub kuralları
 
 ```text
 Kurallar:
-- main'e push yok, merge yok. PR aç.
-- Her geliştirme için uygun feature branch oluştur.
-- Testler (Verify + E2E) geçsin.
-- Commit kimliği: kdemirwarehouse <demirabdulkadir04@gmail.com>
-- Co-Authored-By yok.
-- Anahtar/token hiçbir yere yazılmaz.
-- Her bir küçük ve anlamlı değişiklikte commit + push yap.
-- Conventional Commits standardını kullan.
-- Mevcut kullanıcı değişikliklerini silme.
-- Başarısız testleri gizleme veya devre dışı bırakma.
-- GitHub bağlantısı yoksa yapılan işlemleri ve bekleyen adımları bildir.
+- main dalına doğrudan push veya merge yapılmaz; Pull Request açılır.
+- Her geliştirme için uygun bir feature branch oluşturulur.
+- Testler (Verify + E2E) başarıyla geçmelidir.
+- Commit kimliği depo sahibinin Git ayarlarından alınır.
+- Co-Authored-By satırı eklenmez.
+- Anahtar veya token hiçbir yere yazılmaz.
+- Her küçük ve anlamlı değişiklikte commit + push yapılır.
+- Conventional Commits standardı kullanılır.
+- Mevcut kullanıcı değişiklikleri silinmez.
+- Başarısız testler gizlenmez veya devre dışı bırakılmaz.
+- GitHub bağlantısı yoksa yapılan işlemler ve bekleyen adımlar bildirilir.
 ```
 
-**Şimdi ilk oturumda belirtilen görevlerden başlayarak projeyi başlat. Projenin akademik özgünlüğü konusunda objektif, mühendislik kalitesi konusunda titiz davran.**
+**Çalışmalar ilk oturum görevlerinden başlatılır. Akademik özgünlük konusunda objektif, mühendislik kalitesi konusunda titiz davranılır.**
 
 ---
 
-## Projemizin kısa özeti
+## Proje Özeti
 
-| Özellik | Hedefimiz |
+| Özellik | Hedef |
 |---|---|
 | Proje adı | AirDraw AI |
 | Zorluk | Orta-İleri / Akademik |
@@ -779,12 +780,10 @@ Kurallar:
 | Computer Vision | ✅ |
 | Deep Learning | ✅ |
 | Time Series | ✅ |
-| Kendi veri setimiz | ✅ |
+| Kendi veri setimiz | ✅ (sonraki aşama) |
 | Kendi modelimiz | Araştırma hedefi |
 | 3B görselleştirme | ✅ |
 | Gerçek zamanlı uygulama | ✅ |
 | Akademik makale | Hedefleniyor |
 | GitHub portföyü | ✅ |
 | LinkedIn demosu | ✅ |
-
-**Benim önerim bu projeyi Claude Code üzerinden ayrı bir repository içerisinde başlatman ve bu notu proje başlangıç promptu olarak kullanman.** Özellikle `CLAUDE.md` ve `AGENTS.md` dosyaları sayesinde ilerleyen süreçte hem Claude Code hem de Codex ile aynı proje üzerinde tutarlı şekilde çalışabiliriz.
