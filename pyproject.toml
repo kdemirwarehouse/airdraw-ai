@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airdraw"
+version = "0.0.1"
+description = "Gap completion for air-drawn fingertip trajectories"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy>=2.5,<3"]
+
+[project.optional-dependencies]
+server = ["fastapi>=0.168,<0.169", "uvicorn[standard]>=0.58,<0.59"]
+# Install torch from the CUDA index first, see README.md.
+train = ["torch>=2.16,<2.17"]
+dev = ["pytest>=9.2,<10", "ruff", "httpx2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
