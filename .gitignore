@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Data and models (never committed)
+data/
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+*.ndjson
+mlruns/
+mlflow.db
+
+# Frontend
+node_modules/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
