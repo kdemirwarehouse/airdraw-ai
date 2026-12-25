@@ -4,11 +4,11 @@ Status: proposed. No experiment has been run yet.
 
 ## Working title
 
-*Causal and bidirectional gap completion for air-drawn fingertip trajectories.*
+*Occlusion-Aware Air Drawing Reconstruction Using Lightweight Spatio-Temporal
+Neural Networks.*
 
-The brief's title ("Occlusion-Aware ... Reconstruction") is kept as the
-long-term direction. The first release uses synthetic gaps and does not model
-occluders, so "occlusion-aware" would overclaim.
+Scope note: the first release trains and evaluates on synthetic gaps and does
+not model occluders. Real occlusion is a single-user case study.
 
 ## Problem
 
