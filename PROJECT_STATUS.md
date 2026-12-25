@@ -25,12 +25,11 @@ No model was trained, no UI or server logic was written.
 
 ## Decisions
 
-See `DECISIONS.md`. **Waiting for the owner:**
+See `DECISIONS.md`. Decided by the owner on 2026-12-26:
 
-- D12: Quick, Draw! raw files as the primary training data.
-- D13: leave WiTA and AirLetters out of the first release.
-- D14: evaluate FMKit word-210 as the in-air test set.
-- D15: the new working title.
+- D12-D14 accepted: Quick, Draw! raw files for training; WiTA and AirLetters
+  left out of the first release; FMKit word-210 to be evaluated for in-air tests.
+- D15: the brief's title stays.
 
 ## Problems and risks
 
@@ -61,4 +60,4 @@ See `DECISIONS.md`. **Waiting for the owner:**
 
 Phase 1, first steps: trajectory and gap data types, metrics and gap masking with
 tests, on synthetic data only. Then the Quick, Draw! loader and classical
-baselines, once D12 is accepted.
+baselines.
